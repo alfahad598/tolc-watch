@@ -1,6 +1,6 @@
 {
   "revision": 37,
-  "hash": "0da4c41e400a69b62eb63294c3fe9887ba83736c2bb8dbe5c0cd84e8391b2694",
+  "hash": "268b3e907056d21795886821cc73ec285531c4ce903fffecdd4e3f6e6834bd89",
   "hasDates": true,
   "sessions": {
     "CENT@UNI|SAPIENZA UNIVERSITA' DI ROMA - FACOLTA' DI INGEGNERIA (I3S) - DIPARTIMENTO DI SCIENZE STATISTICHE|ROMA|17/12/2026": {
@@ -17,7 +17,7 @@
       "city": "MESSINA",
       "deadline": "11/12/2026",
       "testDate": "17/12/2026",
-      "status": "POSTI DISPONIBILI"
+      "status": "POSTI ESAURITI"
     },
     "CENT@CASA|SAPIENZA UNIVERSITÀ DI ROMA|ROMA|17/12/2026": {
       "mode": "CENT@CASA",
@@ -54,5 +54,5 @@
   },
   "failCount": 0,
   "failAlerted": false,
-  "checkedAt": "2026-11-29T12:30:29.554Z"
+  "checkedAt": "2026-11-29T12:38:34.328Z"
 }
