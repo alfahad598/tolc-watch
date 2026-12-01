@@ -442,6 +442,33 @@
           "lastError": null
         }
       ]
+    },
+    {
+      "id": "c4678d955464de2e",
+      "dedupeKey": "956c179c9073890e9c5c62f36e42bbe4f4c8c291f6af10efceecd9cebf0c5660",
+      "title": "TOLC Watch — NEW exam date released",
+      "message": "🚨 NEW EXAM DATE(S) RELEASED (1)\n📅 17/12/2026 — Università Ca' Foscari Venezia (VENEZIA), CENT@CASA — register by 11/12/2026 — POSTI ESAURITI\n\n🔗 Book: https://testcisia.it/calendario.php?tolc=cents&lingua=inglese\n🕒 Detected: 12/02/2026, 05:04:59",
+      "url": "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese",
+      "createdAt": "2026-12-01T23:04:59.623Z",
+      "updatedAt": "2026-12-01T23:05:01.411Z",
+      "recipients": [
+        {
+          "chatId": "9227567042",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-01T23:05:00.768Z",
+          "sentAt": "2026-12-01T23:05:00.768Z",
+          "lastError": null
+        },
+        {
+          "chatId": "6415733001",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-01T23:05:01.411Z",
+          "sentAt": "2026-12-01T23:05:01.411Z",
+          "lastError": null
+        }
+      ]
     }
   ]
 }

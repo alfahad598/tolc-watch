@@ -237,6 +237,20 @@
       "attempts": 1,
       "lastError": null,
       "sentAt": "2026-11-26T16:17:27.524Z"
+    },
+    {
+      "id": "7d00a752e135cc0c",
+      "dedupeKey": "956c179c9073890e9c5c62f36e42bbe4f4c8c291f6af10efceecd9cebf0c5660",
+      "title": "TOLC Watch — NEW exam date released",
+      "message": "🚨 NEW EXAM DATE(S) RELEASED (1)\n📅 17/12/2026 — Università Ca' Foscari Venezia (VENEZIA), CENT@CASA — register by 11/12/2026 — POSTI ESAURITI\n\n🔗 Book: https://testcisia.it/calendario.php?tolc=cents&lingua=inglese\n🕒 Detected: 12/02/2026, 05:04:59",
+      "url": "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese",
+      "detectedAt": "2026-12-01T23:04:59.625Z",
+      "createdAt": "2026-12-01T23:04:59.625Z",
+      "updatedAt": "2026-12-01T23:05:00.327Z",
+      "status": "sent",
+      "attempts": 1,
+      "lastError": null,
+      "sentAt": "2026-12-01T23:05:00.327Z"
     }
   ]
 }
