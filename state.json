@@ -1,6 +1,6 @@
 {
-  "revision": 43,
-  "hash": "0cd051e88bff83c92acbd8e75d9088dfc54e9cbed167a10259e3e69dc1f35b74",
+  "revision": 44,
+  "hash": "d91fc111fab5637d9c1b8677558dd31d18babe717ec6bc8ea4fcd6bd74663c1a",
   "hasDates": true,
   "sessions": {
     "CENT@UNI|SAPIENZA UNIVERSITA' DI ROMA - FACOLTA' DI INGEGNERIA (I3S) - DIPARTIMENTO DI SCIENZE STATISTICHE|ROMA|17/12/2026": {
@@ -65,10 +65,18 @@
       "city": "TORINO",
       "deadline": "06/01/2027",
       "testDate": "12/01/2027",
-      "status": "POSTI ESAURITI"
+      "status": "POSTI DISPONIBILI"
+    },
+    "CENT@UNI|POLITECNICO DI TORINO|TASHKENT|12/01/2027": {
+      "mode": "CENT@UNI",
+      "university": "Politecnico di Torino",
+      "city": "TASHKENT",
+      "deadline": "06/01/2027",
+      "testDate": "12/01/2027",
+      "status": "POSTI DISPONIBILI"
     }
   },
   "failCount": 0,
   "failAlerted": false,
-  "checkedAt": "2026-12-04T15:53:06.473Z"
+  "checkedAt": "2026-12-04T19:25:02.001Z"
 }
