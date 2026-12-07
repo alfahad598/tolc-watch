@@ -433,6 +433,20 @@
       "attempts": 1,
       "lastError": null,
       "sentAt": "2026-12-07T11:52:58.394Z"
+    },
+    {
+      "id": "052ab51c22862b6b",
+      "dedupeKey": "4e309b03e65c3106f6d606f726a4fa77ee909736c750d64f31e035ad7049fbd6",
+      "title": "TOLC Watch — Seats available again",
+      "message": "🟢 SEATS AVAILABLE AGAIN\n📅 17/12/2026 — Universita' degli studi di Messina (MESSINA), CENT@UNI — register by 11/12/2026 — 1 POSTI DISPONIBILI\n\n🔗 Book: https://testcisia.it/calendario.php?tolc=cents&lingua=inglese\n🕒 Detected: 12/07/2026, 18:21:15",
+      "url": "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese",
+      "detectedAt": "2026-12-07T12:21:15.508Z",
+      "createdAt": "2026-12-07T12:21:15.508Z",
+      "updatedAt": "2026-12-07T12:21:16.125Z",
+      "status": "sent",
+      "attempts": 1,
+      "lastError": null,
+      "sentAt": "2026-12-07T12:21:16.124Z"
     }
   ]
 }
