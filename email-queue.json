@@ -363,6 +363,20 @@
       "attempts": 1,
       "lastError": null,
       "sentAt": "2026-12-06T02:00:24.103Z"
+    },
+    {
+      "id": "b58dfa3c6af3bcb5",
+      "dedupeKey": "90014eaa216aaf15cecfa991a99b56f16f9f2c44c402290c4783f321cc0136ee",
+      "title": "TOLC Watch — Seats available again",
+      "message": "🟢 SEATS AVAILABLE AGAIN\n📅 17/12/2026 — Università degli studi di Padova (PADOVA), CENT@CASA — register by 11/12/2026 — 50 POSTI DISPONIBILI\n\n🔗 Book: https://testcisia.it/calendario.php?tolc=cents&lingua=inglese\n🕒 Detected: 12/07/2026, 15:07:31",
+      "url": "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese",
+      "detectedAt": "2026-12-07T09:07:31.052Z",
+      "createdAt": "2026-12-07T09:07:31.052Z",
+      "updatedAt": "2026-12-07T09:07:31.631Z",
+      "status": "sent",
+      "attempts": 1,
+      "lastError": null,
+      "sentAt": "2026-12-07T09:07:31.630Z"
     }
   ]
 }
