@@ -712,6 +712,33 @@
           "lastError": null
         }
       ]
+    },
+    {
+      "id": "9cff5384f26bcaff",
+      "dedupeKey": "33999b118c2dd78c4ab19b084a4f6bcaa4a6d478faaf8f7c472731095d367895",
+      "title": "TOLC Watch — Seats available again",
+      "message": "🟢 SEATS AVAILABLE AGAIN\n📅 12/01/2027 — Politecnico di Torino (TASHKENT), CENT@UNI — register by 06/01/2027 — 1 POSTI DISPONIBILI\n\n🔗 Book: https://testcisia.it/calendario.php?tolc=cents&lingua=inglese\n🕒 Detected: 12/07/2026, 15:21:41",
+      "url": "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese",
+      "createdAt": "2026-12-07T09:21:41.421Z",
+      "updatedAt": "2026-12-07T09:21:42.495Z",
+      "recipients": [
+        {
+          "chatId": "9227567042",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-07T09:21:41.976Z",
+          "sentAt": "2026-12-07T09:21:41.976Z",
+          "lastError": null
+        },
+        {
+          "chatId": "6415733001",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-07T09:21:42.495Z",
+          "sentAt": "2026-12-07T09:21:42.495Z",
+          "lastError": null
+        }
+      ]
     }
   ]
 }

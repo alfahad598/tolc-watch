@@ -1,6 +1,6 @@
 {
-  "revision": 47,
-  "hash": "7215267ab2491c1140b53b83d7e444f3988630a24a03c13c9b7a816f78c75d53",
+  "revision": 48,
+  "hash": "5df0813ed727cd3b0980ee40f61a941fb143ed894ad167c03b64e20ae6ff7fe6",
   "hasDates": true,
   "sessions": {
     "CENT@UNI|SAPIENZA UNIVERSITA' DI ROMA - FACOLTA' DI INGEGNERIA (I3S) - DIPARTIMENTO DI SCIENZE STATISTICHE|ROMA|17/12/2026": {
@@ -41,7 +41,7 @@
       "city": "PADOVA",
       "deadline": "11/12/2026",
       "testDate": "17/12/2026",
-      "status": "POSTI DISPONIBILI"
+      "status": "POSTI ESAURITI"
     },
     "CENT@CASA|UNIVERSITÀ CA' FOSCARI VENEZIA|VENEZIA|17/12/2026": {
       "mode": "CENT@CASA",
@@ -73,10 +73,10 @@
       "city": "TASHKENT",
       "deadline": "06/01/2027",
       "testDate": "12/01/2027",
-      "status": "POSTI ESAURITI"
+      "status": "POSTI DISPONIBILI"
     }
   },
   "failCount": 0,
   "failAlerted": false,
-  "checkedAt": "2026-12-07T09:07:34.258Z"
+  "checkedAt": "2026-12-07T09:21:42.496Z"
 }
