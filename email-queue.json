@@ -629,6 +629,20 @@
       "attempts": 1,
       "lastError": null,
       "sentAt": "2026-12-09T18:51:50.044Z"
+    },
+    {
+      "id": "d5e774a640e01df8",
+      "dedupeKey": "edecc41b7b42f56c2ce2f65d901effc3cd2d5b62711b1ecd1ebd30d74ce7ed5a",
+      "title": "TOLC Watch — Seats available again",
+      "message": "🟢 SEATS AVAILABLE AGAIN\n📅 17/12/2026 — Politecnico di Milano (MILANO), CENT@CASA — register by 11/12/2026 — 81 POSTI DISPONIBILI\n\n🔗 Book: https://testcisia.it/calendario.php?tolc=cents&lingua=inglese\n🕒 Detected: 12/10/2026, 15:48:59",
+      "url": "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese",
+      "detectedAt": "2026-12-10T09:48:59.965Z",
+      "createdAt": "2026-12-10T09:48:59.965Z",
+      "updatedAt": "2026-12-10T09:49:01.023Z",
+      "status": "sent",
+      "attempts": 1,
+      "lastError": null,
+      "sentAt": "2026-12-10T09:49:01.023Z"
     }
   ]
 }
