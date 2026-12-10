@@ -1279,6 +1279,33 @@
           "lastError": null
         }
       ]
+    },
+    {
+      "id": "155a38f5b876862b",
+      "dedupeKey": "44c714f976f3999f9c7233a5d94bc8bb823ecebb950fd80e55e43e09fae77b70",
+      "title": "TOLC Watch — NEW exam date released",
+      "message": "🚨 NEW EXAM DATE(S) RELEASED (1)\n📅 12/01/2027 — Universita' Degli Studi di Trieste (TRIESTE), CENT@UNI — register by 06/01/2027 — 34 POSTI DISPONIBILI\n\n🔗 Book: https://testcisia.it/calendario.php?tolc=cents&lingua=inglese\n🕒 Detected: 12/10/2026, 19:50:45",
+      "url": "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese",
+      "createdAt": "2026-12-10T13:50:45.957Z",
+      "updatedAt": "2026-12-10T13:50:47.137Z",
+      "recipients": [
+        {
+          "chatId": "9227567042",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-10T13:50:46.586Z",
+          "sentAt": "2026-12-10T13:50:46.586Z",
+          "lastError": null
+        },
+        {
+          "chatId": "6415733001",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-10T13:50:47.137Z",
+          "sentAt": "2026-12-10T13:50:47.137Z",
+          "lastError": null
+        }
+      ]
     }
   ]
 }
