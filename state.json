@@ -1,6 +1,6 @@
 {
   "revision": 65,
-  "hash": "afc9ca80f255e5f8ed534d38c28ac1177355be43c22ca3fdec1846d1d1437454",
+  "hash": "ddb7d11bd6660ca9f3aecc361ebc19ee45d43d4143106f1aec656260e55d66ee",
   "hasDates": true,
   "sessions": {
     "CENT@UNI|SAPIENZA UNIVERSITA' DI ROMA - FACOLTA' DI INGEGNERIA (I3S) - DIPARTIMENTO DI SCIENZE STATISTICHE|ROMA|17/12/2026": {
@@ -33,7 +33,7 @@
       "city": "MILANO",
       "deadline": "11/12/2026",
       "testDate": "17/12/2026",
-      "status": "POSTI ESAURITI"
+      "status": "ISCRIZIONI CHIUSE"
     },
     "CENT@CASA|UNIVERSITÀ DEGLI STUDI DI PADOVA|PADOVA|17/12/2026": {
       "mode": "CENT@CASA",
@@ -78,5 +78,5 @@
   },
   "failCount": 0,
   "failAlerted": false,
-  "checkedAt": "2026-12-10T09:14:45.210Z"
+  "checkedAt": "2026-12-10T09:32:52.737Z"
 }
