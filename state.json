@@ -1,6 +1,6 @@
 {
   "revision": 69,
-  "hash": "bece277131c11b50405cd5442e200972f9374d515f8a1052047538bcd374ab8d",
+  "hash": "1a3ace052daafefa7dd01a0c424cde10447dd4d6e58e477c082e3ad9efde72da",
   "hasDates": true,
   "sessions": {
     "CENT@UNI|SAPIENZA UNIVERSITA' DI ROMA - FACOLTA' DI INGEGNERIA (I3S) - DIPARTIMENTO DI SCIENZE STATISTICHE|ROMA|17/12/2026": {
@@ -9,7 +9,7 @@
       "city": "ROMA",
       "deadline": "11/12/2026",
       "testDate": "17/12/2026",
-      "status": "POSTI ESAURITI"
+      "status": "ISCRIZIONI CONCLUSE"
     },
     "CENT@UNI|UNIVERSITA' DEGLI STUDI DI MESSINA|MESSINA|17/12/2026": {
       "mode": "CENT@UNI",
@@ -17,7 +17,7 @@
       "city": "MESSINA",
       "deadline": "11/12/2026",
       "testDate": "17/12/2026",
-      "status": "POSTI ESAURITI"
+      "status": "ISCRIZIONI CONCLUSE"
     },
     "CENT@CASA|SAPIENZA UNIVERSITÀ DI ROMA|ROMA|17/12/2026": {
       "mode": "CENT@CASA",
@@ -25,7 +25,7 @@
       "city": "ROMA",
       "deadline": "11/12/2026",
       "testDate": "17/12/2026",
-      "status": "POSTI ESAURITI"
+      "status": "ISCRIZIONI CONCLUSE"
     },
     "CENT@CASA|POLITECNICO DI MILANO|MILANO|17/12/2026": {
       "mode": "CENT@CASA",
@@ -33,7 +33,7 @@
       "city": "MILANO",
       "deadline": "11/12/2026",
       "testDate": "17/12/2026",
-      "status": "POSTI ESAURITI"
+      "status": "ISCRIZIONI CONCLUSE"
     },
     "CENT@CASA|UNIVERSITÀ DEGLI STUDI DI PADOVA|PADOVA|17/12/2026": {
       "mode": "CENT@CASA",
@@ -41,7 +41,7 @@
       "city": "PADOVA",
       "deadline": "11/12/2026",
       "testDate": "17/12/2026",
-      "status": "POSTI ESAURITI"
+      "status": "ISCRIZIONI CONCLUSE"
     },
     "CENT@CASA|UNIVERSITÀ CA' FOSCARI VENEZIA|VENEZIA|17/12/2026": {
       "mode": "CENT@CASA",
@@ -49,7 +49,7 @@
       "city": "VENEZIA",
       "deadline": "11/12/2026",
       "testDate": "17/12/2026",
-      "status": "POSTI ESAURITI"
+      "status": "ISCRIZIONI CONCLUSE"
     },
     "CENT@CASA|SAPIENZA UNIVERSITÀ DI ROMA|ROMA|12/01/2027": {
       "mode": "CENT@CASA",
@@ -86,5 +86,5 @@
   },
   "failCount": 0,
   "failAlerted": false,
-  "checkedAt": "2026-12-11T07:00:29.055Z"
+  "checkedAt": "2026-12-11T18:00:31.218Z"
 }
