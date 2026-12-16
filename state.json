@@ -1,6 +1,6 @@
 {
   "revision": 71,
-  "hash": "4b392a9368dc6a62fbb2045fcf2a0860f1d0d159145171cfcdffef50fe7539c3",
+  "hash": "207990c95b7fa98f95e9bc5419aa512ec9b597d97d2f2d0658bdf35214da83d8",
   "hasDates": true,
   "sessions": {
     "CENT@UNI|SAPIENZA UNIVERSITA' DI ROMA - FACOLTA' DI INGEGNERIA (I3S) - DIPARTIMENTO DI SCIENZE STATISTICHE|ROMA|17/12/2026": {
@@ -89,10 +89,10 @@
       "city": "TASHKENT",
       "deadline": "06/01/2027",
       "testDate": "12/01/2027",
-      "status": "POSTI DISPONIBILI"
+      "status": "POSTI ESAURITI"
     }
   },
   "failCount": 0,
   "failAlerted": false,
-  "checkedAt": "2026-12-16T10:53:44.975Z"
+  "checkedAt": "2026-12-16T11:09:53.844Z"
 }
