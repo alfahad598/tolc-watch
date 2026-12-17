@@ -1360,6 +1360,33 @@
           "lastError": null
         }
       ]
+    },
+    {
+      "id": "baae567604652076",
+      "dedupeKey": "82e01f3294e19c0958153a33215b8219ba0284894bde0076d23eae3d0327640e",
+      "title": "TOLC Watch — Seats available again",
+      "message": "🟢 SEATS AVAILABLE AGAIN\n📅 12/01/2027 — Sapienza Università di Roma (ROMA), CENT@CASA — register by 06/01/2027 — 96 POSTI DISPONIBILI\n\n🔗 Book: https://testcisia.it/calendario.php?tolc=cents&lingua=inglese\n🕒 Detected: 12/17/2026, 16:43:10",
+      "url": "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese",
+      "createdAt": "2026-12-17T10:43:10.167Z",
+      "updatedAt": "2026-12-17T10:43:12.407Z",
+      "recipients": [
+        {
+          "chatId": "9227567042",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-17T10:43:11.537Z",
+          "sentAt": "2026-12-17T10:43:11.537Z",
+          "lastError": null
+        },
+        {
+          "chatId": "6415733001",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-17T10:43:12.407Z",
+          "sentAt": "2026-12-17T10:43:12.407Z",
+          "lastError": null
+        }
+      ]
     }
   ]
 }
