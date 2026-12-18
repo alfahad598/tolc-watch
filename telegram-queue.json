@@ -1414,6 +1414,33 @@
           "lastError": null
         }
       ]
+    },
+    {
+      "id": "ab150d0298dda44a",
+      "dedupeKey": "9d6f8be3b7ed1803c6a6b4620f985d6d7736b13cf4e1a11e3c6074c716225f6a",
+      "title": "TOLC Watch — NEW exam date released",
+      "message": "🚨 NEW EXAM DATE(S) RELEASED (1)\n📅 12/01/2027 — Università degli studi di Brescia (BRESCIA), CENT@CASA — register by 06/01/2027 — 30 POSTI DISPONIBILI\n\n🔗 Book: https://testcisia.it/calendario.php?tolc=cents&lingua=inglese\n🕒 Detected: 12/18/2026, 13:45:49",
+      "url": "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese",
+      "createdAt": "2026-12-18T07:45:49.077Z",
+      "updatedAt": "2026-12-18T07:45:51.027Z",
+      "recipients": [
+        {
+          "chatId": "9227567042",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-18T07:45:50.259Z",
+          "sentAt": "2026-12-18T07:45:50.259Z",
+          "lastError": null
+        },
+        {
+          "chatId": "6415733001",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-18T07:45:51.027Z",
+          "sentAt": "2026-12-18T07:45:51.027Z",
+          "lastError": null
+        }
+      ]
     }
   ]
 }
