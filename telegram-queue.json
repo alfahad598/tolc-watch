@@ -1416,28 +1416,28 @@
       ]
     },
     {
-      "id": "ab150d0298dda44a",
+      "id": "b7461d346e1cba3c",
       "dedupeKey": "9d6f8be3b7ed1803c6a6b4620f985d6d7736b13cf4e1a11e3c6074c716225f6a",
       "title": "TOLC Watch — NEW exam date released",
-      "message": "🚨 NEW EXAM DATE(S) RELEASED (1)\n📅 12/01/2027 — Università degli studi di Brescia (BRESCIA), CENT@CASA — register by 06/01/2027 — 30 POSTI DISPONIBILI\n\n🔗 Book: https://testcisia.it/calendario.php?tolc=cents&lingua=inglese\n🕒 Detected: 12/18/2026, 13:45:49",
+      "message": "🚨 NEW EXAM DATE(S) RELEASED (1)\n📅 12/01/2027 — Università degli studi di Brescia (BRESCIA), CENT@CASA — register by 06/01/2027 — POSTI ESAURITI\n\n🔗 Book: https://testcisia.it/calendario.php?tolc=cents&lingua=inglese\n🕒 Detected: 12/18/2026, 14:20:25",
       "url": "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese",
-      "createdAt": "2026-12-18T07:45:49.077Z",
-      "updatedAt": "2026-12-18T07:45:51.027Z",
+      "createdAt": "2026-12-18T08:20:25.836Z",
+      "updatedAt": "2026-12-18T08:20:27.009Z",
       "recipients": [
         {
           "chatId": "9227567042",
           "status": "sent",
           "attempts": 1,
-          "updatedAt": "2026-12-18T07:45:50.259Z",
-          "sentAt": "2026-12-18T07:45:50.259Z",
+          "updatedAt": "2026-12-18T08:20:26.435Z",
+          "sentAt": "2026-12-18T08:20:26.435Z",
           "lastError": null
         },
         {
           "chatId": "6415733001",
           "status": "sent",
           "attempts": 1,
-          "updatedAt": "2026-12-18T07:45:51.027Z",
-          "sentAt": "2026-12-18T07:45:51.027Z",
+          "updatedAt": "2026-12-18T08:20:27.009Z",
+          "sentAt": "2026-12-18T08:20:27.009Z",
           "lastError": null
         }
       ]
