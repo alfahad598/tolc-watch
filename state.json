@@ -1,6 +1,6 @@
 {
   "revision": 77,
-  "hash": "6358663d8686a71e1faee1e9ac6e0e7ac7d5c46df5db24c5b329e595c9ea05d8",
+  "hash": "b768fa3f845cd093666235bf85a60e7a0265a35ad44df4c5eee151c507f69f71",
   "hasDates": true,
   "sessions": {
     "CENT@CASA|SAPIENZA UNIVERSITÀ DI ROMA|ROMA|12/01/2027": {
@@ -41,7 +41,7 @@
       "city": "NAPOLI",
       "deadline": "06/01/2027",
       "testDate": "12/01/2027",
-      "status": "POSTI DISPONIBILI"
+      "status": "POSTI ESAURITI"
     },
     "CENT@UNI|UNIVERSITA' DEGLI STUDI DI TRIESTE|TRIESTE|12/01/2027": {
       "mode": "CENT@UNI",
@@ -70,5 +70,5 @@
   },
   "failCount": 0,
   "failAlerted": false,
-  "checkedAt": "2026-12-21T15:06:29.477Z"
+  "checkedAt": "2026-12-21T15:52:51.904Z"
 }
