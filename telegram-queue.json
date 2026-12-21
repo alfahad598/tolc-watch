@@ -1495,6 +1495,33 @@
           "lastError": null
         }
       ]
+    },
+    {
+      "id": "a8f1e31964c319db",
+      "dedupeKey": "603f1123430a2a0edd9aab7675f5d819e4da93a5a0d94a2ab8d8be674b439ea0",
+      "title": "TOLC Watch — Seats available again",
+      "message": "🟢 SEATS AVAILABLE AGAIN\n📅 12/01/2027 — Università Degli Studi Di Napoli Federico II (NAPOLI), CENT@UNI — register by 06/01/2027 — 2 POSTI DISPONIBILI\n\n🔗 Book: https://testcisia.it/calendario.php?tolc=cents&lingua=inglese\n🕒 Detected: 12/21/2026, 21:06:28",
+      "url": "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese",
+      "createdAt": "2026-12-21T15:06:28.056Z",
+      "updatedAt": "2026-12-21T15:06:29.475Z",
+      "recipients": [
+        {
+          "chatId": "9227567042",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-21T15:06:28.821Z",
+          "sentAt": "2026-12-21T15:06:28.821Z",
+          "lastError": null
+        },
+        {
+          "chatId": "6415733001",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-21T15:06:29.475Z",
+          "sentAt": "2026-12-21T15:06:29.475Z",
+          "lastError": null
+        }
+      ]
     }
   ]
 }
