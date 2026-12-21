@@ -1468,6 +1468,33 @@
           "lastError": null
         }
       ]
+    },
+    {
+      "id": "2db06248b47ed8e0",
+      "dedupeKey": "aca892eff5dfa756458fd2d58f9bd108e5d57ba294fc93601677956ea2c28fb6",
+      "title": "TOLC Watch — NEW exam date released",
+      "message": "🚨 NEW EXAM DATE(S) RELEASED (1)\n📅 12/01/2027 — Università Degli Studi Di Napoli Federico II (NAPOLI), CENT@UNI — register by 06/01/2027 — 23 POSTI DISPONIBILI\n\n🟢 SEATS AVAILABLE AGAIN\n📅 12/01/2027 — Universita' Degli Studi di Trieste (TRIESTE), CENT@UNI — register by 06/01/2027 — 1 POSTI DISPONIBILI\n\n🔗 Book: https://testcisia.it/calendario.php?tolc=cents&lingua=inglese\n🕒 Detected: 12/21/2026, 20:36:10",
+      "url": "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese",
+      "createdAt": "2026-12-21T14:36:10.070Z",
+      "updatedAt": "2026-12-21T14:36:11.506Z",
+      "recipients": [
+        {
+          "chatId": "9227567042",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-21T14:36:10.818Z",
+          "sentAt": "2026-12-21T14:36:10.818Z",
+          "lastError": null
+        },
+        {
+          "chatId": "6415733001",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-21T14:36:11.506Z",
+          "sentAt": "2026-12-21T14:36:11.506Z",
+          "lastError": null
+        }
+      ]
     }
   ]
 }
