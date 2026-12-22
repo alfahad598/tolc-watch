@@ -1,6 +1,6 @@
 {
   "revision": 78,
-  "hash": "b768fa3f845cd093666235bf85a60e7a0265a35ad44df4c5eee151c507f69f71",
+  "hash": "e6cccc8e4d35ef0039652214a68878042f5e4df1308605919445c01b9951ae23",
   "hasDates": true,
   "sessions": {
     "CENT@CASA|SAPIENZA UNIVERSITÀ DI ROMA|ROMA|12/01/2027": {
@@ -17,7 +17,7 @@
       "city": "MILANO",
       "deadline": "06/01/2027",
       "testDate": "12/01/2027",
-      "status": "POSTI ESAURITI"
+      "status": "ISCRIZIONI CHIUSE"
     },
     "CENT@CASA|UNIVERSITÀ DEGLI STUDI DI BRESCIA|BRESCIA|12/01/2027": {
       "mode": "CENT@CASA",
@@ -70,5 +70,5 @@
   },
   "failCount": 0,
   "failAlerted": false,
-  "checkedAt": "2026-12-22T09:00:18.643Z"
+  "checkedAt": "2026-12-22T09:58:44.243Z"
 }
