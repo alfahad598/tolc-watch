@@ -1549,6 +1549,33 @@
           "lastError": null
         }
       ]
+    },
+    {
+      "id": "eb38e99cc59de1d0",
+      "dedupeKey": "6ba3dcd55e5c21c595abd9c3af1c72380e1fab8bdec941a7333f11a78d0d5336",
+      "title": "TOLC Watch — NEW exam date released",
+      "message": "🚨 NEW EXAM DATE(S) RELEASED (1)\n📅 12/01/2027 — Università degli studi di Padova (PADOVA), CENT@CASA — register by 06/01/2027 — POSTI ESAURITI\n\n🔗 Book: https://testcisia.it/calendario.php?tolc=cents&lingua=inglese\n🕒 Detected: 12/22/2026, 20:55:49",
+      "url": "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese",
+      "createdAt": "2026-12-22T14:55:49.921Z",
+      "updatedAt": "2026-12-22T14:55:52.362Z",
+      "recipients": [
+        {
+          "chatId": "9227567042",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-22T14:55:51.050Z",
+          "sentAt": "2026-12-22T14:55:51.050Z",
+          "lastError": null
+        },
+        {
+          "chatId": "6415733001",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-22T14:55:52.362Z",
+          "sentAt": "2026-12-22T14:55:52.362Z",
+          "lastError": null
+        }
+      ]
     }
   ]
 }

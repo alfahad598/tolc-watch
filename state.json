@@ -1,6 +1,6 @@
 {
-  "revision": 78,
-  "hash": "e6cccc8e4d35ef0039652214a68878042f5e4df1308605919445c01b9951ae23",
+  "revision": 79,
+  "hash": "b6ceb3268dd2524c49441e5a42bb45ca763b2d7be6804761a074c081bfc7a263",
   "hasDates": true,
   "sessions": {
     "CENT@CASA|SAPIENZA UNIVERSITÀ DI ROMA|ROMA|12/01/2027": {
@@ -18,6 +18,14 @@
       "deadline": "06/01/2027",
       "testDate": "12/01/2027",
       "status": "ISCRIZIONI CHIUSE"
+    },
+    "CENT@CASA|UNIVERSITÀ DEGLI STUDI DI PADOVA|PADOVA|12/01/2027": {
+      "mode": "CENT@CASA",
+      "university": "Università degli studi di Padova",
+      "city": "PADOVA",
+      "deadline": "06/01/2027",
+      "testDate": "12/01/2027",
+      "status": "POSTI ESAURITI"
     },
     "CENT@CASA|UNIVERSITÀ DEGLI STUDI DI BRESCIA|BRESCIA|12/01/2027": {
       "mode": "CENT@CASA",
@@ -70,5 +78,5 @@
   },
   "failCount": 0,
   "failAlerted": false,
-  "checkedAt": "2026-12-22T11:59:36.529Z"
+  "checkedAt": "2026-12-22T14:55:52.364Z"
 }
