@@ -1576,6 +1576,33 @@
           "lastError": null
         }
       ]
+    },
+    {
+      "id": "9037ed3c8104b7b6",
+      "dedupeKey": "ad4e7c1de3dcb8c226eeef4e340297bfa60475f6aebeb106159f27dd577089d8",
+      "title": "TOLC Watch — NEW exam date released",
+      "message": "🚨 NEW EXAM DATE(S) RELEASED (1)\n📅 12/01/2027 — Università degli studi della Campania (CASERTA), CENT@CASA — register by 06/01/2027 — 22 POSTI DISPONIBILI\n\n🔗 Book: https://testcisia.it/calendario.php?tolc=cents&lingua=inglese\n🕒 Detected: 12/23/2026, 19:21:29",
+      "url": "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese",
+      "createdAt": "2026-12-23T13:21:29.826Z",
+      "updatedAt": "2026-12-23T13:21:31.862Z",
+      "recipients": [
+        {
+          "chatId": "9227567042",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-23T13:21:31.026Z",
+          "sentAt": "2026-12-23T13:21:31.026Z",
+          "lastError": null
+        },
+        {
+          "chatId": "6415733001",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-23T13:21:31.862Z",
+          "sentAt": "2026-12-23T13:21:31.862Z",
+          "lastError": null
+        }
+      ]
     }
   ]
 }
