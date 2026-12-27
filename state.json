@@ -84,7 +84,7 @@
       "status": "POSTI ESAURITI"
     }
   },
-  "failCount": 0,
+  "failCount": 1,
   "failAlerted": false,
-  "checkedAt": "2026-12-27T17:38:43.112Z"
+  "checkedAt": "2026-12-27T17:45:16.310Z"
 }
