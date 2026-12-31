@@ -1,13 +1,13 @@
 {
-  "revision": 80,
-  "hash": "c5bf98525dba09fa58683370a416f4f025155be7254ba42ec50cedc59826fefb",
+  "revision": 81,
+  "hash": "d64062e8f133ad0c39177bc6311e85a73dcfe412f97dad8ba69d9fd735ea7d2d",
   "hasDates": true,
   "sessions": {
     "CENT@CASA|UNIVERSITÀ DEGLI STUDI DELLA CAMPANIA|CASERTA|12/01/2027": {
       "mode": "CENT@CASA",
       "university": "Università degli studi della Campania",
       "city": "CASERTA",
-      "deadline": "06/01/2027",
+      "deadline": "07/01/2027",
       "testDate": "12/01/2027",
       "status": "POSTI ESAURITI"
     },
@@ -15,7 +15,7 @@
       "mode": "CENT@CASA",
       "university": "Sapienza Università di Roma",
       "city": "ROMA",
-      "deadline": "06/01/2027",
+      "deadline": "07/01/2027",
       "testDate": "12/01/2027",
       "status": "POSTI ESAURITI"
     },
@@ -23,7 +23,7 @@
       "mode": "CENT@CASA",
       "university": "Politecnico di Milano",
       "city": "MILANO",
-      "deadline": "06/01/2027",
+      "deadline": "07/01/2027",
       "testDate": "12/01/2027",
       "status": "ISCRIZIONI CHIUSE"
     },
@@ -31,7 +31,7 @@
       "mode": "CENT@CASA",
       "university": "Università degli studi di Padova",
       "city": "PADOVA",
-      "deadline": "06/01/2027",
+      "deadline": "07/01/2027",
       "testDate": "12/01/2027",
       "status": "POSTI ESAURITI"
     },
@@ -39,7 +39,7 @@
       "mode": "CENT@CASA",
       "university": "Università degli studi di Brescia",
       "city": "BRESCIA",
-      "deadline": "06/01/2027",
+      "deadline": "07/01/2027",
       "testDate": "12/01/2027",
       "status": "POSTI ESAURITI"
     },
@@ -47,7 +47,7 @@
       "mode": "CENT@CASA",
       "university": "Università Ca' Foscari Venezia",
       "city": "VENEZIA",
-      "deadline": "06/01/2027",
+      "deadline": "07/01/2027",
       "testDate": "12/01/2027",
       "status": "POSTI ESAURITI"
     },
@@ -55,7 +55,7 @@
       "mode": "CENT@UNI",
       "university": "Università Degli Studi Di Napoli Federico II",
       "city": "NAPOLI",
-      "deadline": "06/01/2027",
+      "deadline": "07/01/2027",
       "testDate": "12/01/2027",
       "status": "POSTI ESAURITI"
     },
@@ -63,7 +63,7 @@
       "mode": "CENT@UNI",
       "university": "Universita' Degli Studi di Trieste",
       "city": "TRIESTE",
-      "deadline": "06/01/2027",
+      "deadline": "07/01/2027",
       "testDate": "12/01/2027",
       "status": "POSTI ESAURITI"
     },
@@ -71,7 +71,7 @@
       "mode": "CENT@UNI",
       "university": "Politecnico di Torino",
       "city": "TORINO",
-      "deadline": "06/01/2027",
+      "deadline": "07/01/2027",
       "testDate": "12/01/2027",
       "status": "POSTI ESAURITI"
     },
@@ -79,12 +79,12 @@
       "mode": "CENT@UNI",
       "university": "Politecnico di Torino",
       "city": "TASHKENT",
-      "deadline": "06/01/2027",
+      "deadline": "07/01/2027",
       "testDate": "12/01/2027",
       "status": "POSTI ESAURITI"
     }
   },
   "failCount": 0,
   "failAlerted": false,
-  "checkedAt": "2026-12-31T22:13:06.831Z"
+  "checkedAt": "2026-12-31T23:11:30.414Z"
 }

@@ -1603,6 +1603,33 @@
           "lastError": null
         }
       ]
+    },
+    {
+      "id": "116cef0fd81dca5d",
+      "dedupeKey": "b91cff8daa7821fb2c13929e983427677bc4eabbe84814b8d5157b2129d372ee",
+      "title": "TOLC Watch — Schedule changed",
+      "message": "🕒 REGISTRATION DEADLINE CHANGED\n📅 12/01/2027 — Università degli studi della Campania (CASERTA), CENT@CASA — register by 07/01/2027 — POSTI ESAURITI (was 06/01/2027)\n📅 12/01/2027 — Sapienza Università di Roma (ROMA), CENT@CASA — register by 07/01/2027 — POSTI ESAURITI (was 06/01/2027)\n📅 12/01/2027 — Politecnico di Milano (MILANO), CENT@CASA — register by 07/01/2027 — ISCRIZIONI CHIUSE (was 06/01/2027)\n📅 12/01/2027 — Università degli studi di Padova (PADOVA), CENT@CASA — register by 07/01/2027 — POSTI ESAURITI (was 06/01/2027)\n📅 12/01/2027 — Università degli studi di Brescia (BRESCIA), CENT@CASA — register by 07/01/2027 — POSTI ESAURITI (was 06/01/2027)\n📅 12/01/2027 — Università Ca' Foscari Venezia (VENEZIA), CENT@CASA — register by 07/01/2027 — POSTI ESAURITI (was 06/01/2027)\n📅 12/01/2027 — Università Degli Studi Di Napoli Federico II (NAPOLI), CENT@UNI — register by 07/01/2027 — POSTI ESAURITI (was 06/01/2027)\n📅 12/01/2027 — Universita' Degli Studi di Trieste (TRIESTE), CENT@UNI — register by 07/01/2027 — POSTI ESAURITI (was 06/01/2027)\n📅 12/01/2027 — Politecnico di Torino (TORINO), CENT@UNI — register by 07/01/2027 — POSTI ESAURITI (was 06/01/2027)\n📅 12/01/2027 — Politecnico di Torino (TASHKENT), CENT@UNI — register by 07/01/2027 — POSTI ESAURITI (was 06/01/2027)\n\n🔗 Book: https://testcisia.it/calendario.php?tolc=cents&lingua=inglese\n🕒 Detected: 01/01/2027, 05:11:28",
+      "url": "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese",
+      "createdAt": "2026-12-31T23:11:28.545Z",
+      "updatedAt": "2026-12-31T23:11:30.412Z",
+      "recipients": [
+        {
+          "chatId": "9227567042",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-31T23:11:29.728Z",
+          "sentAt": "2026-12-31T23:11:29.728Z",
+          "lastError": null
+        },
+        {
+          "chatId": "6415733001",
+          "status": "sent",
+          "attempts": 1,
+          "updatedAt": "2026-12-31T23:11:30.412Z",
+          "sentAt": "2026-12-31T23:11:30.412Z",
+          "lastError": null
+        }
+      ]
     }
   ]
 }
